@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": "Punjabi Tadka",
+    "logo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=100&q=80",
+    "cuisine": ["North Indian", "Punjabi"],
+    "rating": 4.4,
+    "deliveryTime": 30,
+    "offers": ["50% OFF", "Free Delivery"],
+    "menu": [
+      {"id": 101, "name": "Paneer Butter Masala", "desc": "Creamy paneer curry.", "price": 199, "veg": true, "img": "https://images.unsplash.com/photo-1600628422019-6c3e1f8c8c6a?w=400&q=80"},
+      {"id": 102, "name": "Dal Makhani", "desc": "Rich black lentil curry.", "price": 179, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 103, "name": "Butter Chicken", "desc": "Classic creamy chicken curry.", "price": 249, "veg": false, "img": "https://images.unsplash.com/photo-1523987355523-c7b5b0723c6a?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bombay Bites",
+    "logo": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=100&q=80",
+    "lat": 19.0728,
+    "lng": 72.8826,
+    "cuisine": ["Street Food", "Maharashtrian"],
+    "rating": 4.2,
+    "deliveryTime": 25,
+    "offers": ["30% OFF"],
+    "menu": [
+      {"id": 201, "name": "Vada Pav", "desc": "Mumbai's favorite spicy potato bun.", "price": 49, "veg": true, "img": "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=400&q=80"},
+      {"id": 202, "name": "Pav Bhaji", "desc": "Spicy mashed veggies with buttered buns.", "price": 99, "veg": true, "img": "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=400&q=80"},
+      {"id": 203, "name": "Misal Pav", "desc": "Spicy sprouted curry with bread.", "price": 89, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sushi World",
+    "logo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=100&q=80",
+    "lat": 28.7041,
+    "lng": 77.1025,
+    "cuisine": ["Japanese", "Asian"],
+    "rating": 4.7,
+    "deliveryTime": 40,
+    "offers": ["20% OFF on Sushi"],
+    "menu": [
+      {"id": 301, "name": "Veg Sushi Platter", "desc": "Assorted veg sushi rolls.", "price": 299, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 302, "name": "Salmon Nigiri", "desc": "Fresh salmon over rice.", "price": 349, "veg": false, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 303, "name": "Tempura Udon", "desc": "Udon noodles with tempura.", "price": 229, "veg": false, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tandoori Nights",
+    "logo": "https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=100&q=80",
+    "lat": 28.4089,
+    "lng": 77.3178,
+    "cuisine": ["North Indian", "Mughlai"],
+    "rating": 4.5,
+    "deliveryTime": 32,
+    "offers": ["40% OFF", "Free Dessert"],
+    "menu": [
+      {"id": 401, "name": "Tandoori Chicken", "desc": "Char-grilled chicken with spices.", "price": 259, "veg": false, "img": "https://images.unsplash.com/photo-1523987355523-c7b5b0723c6a?w=400&q=80"},
+      {"id": 402, "name": "Paneer Tikka", "desc": "Grilled cottage cheese cubes.", "price": 199, "veg": true, "img": "https://images.unsplash.com/photo-1600628422019-6c3e1f8c8c6a?w=400&q=80"},
+      {"id": 403, "name": "Butter Naan", "desc": "Soft Indian bread with butter.", "price": 59, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Wok Express",
+    "logo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=100&q=80",
+    "lat": 22.5726,
+    "lng": 88.3639,
+    "cuisine": ["Chinese", "Asian"],
+    "rating": 4.3,
+    "deliveryTime": 28,
+    "offers": ["20% OFF", "Free Spring Roll"],
+    "menu": [
+      {"id": 501, "name": "Veg Hakka Noodles", "desc": "Stir-fried noodles with veggies.", "price": 139, "veg": true, "img": "https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=400&q=80"},
+      {"id": 502, "name": "Chicken Manchurian", "desc": "Spicy chicken balls in sauce.", "price": 179, "veg": false, "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&q=80"},
+      {"id": 503, "name": "Spring Roll", "desc": "Crispy rolls with veggie filling.", "price": 99, "veg": true, "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sweet Treats",
+    "logo": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=100&q=80",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "cuisine": ["Desserts", "Bakery"],
+    "rating": 4.8,
+    "deliveryTime": 22,
+    "offers": ["Buy 1 Get 1 Free"],
+    "menu": [
+      {"id": 601, "name": "Chocolate Brownie", "desc": "Rich chocolate dessert.", "price": 89, "veg": true, "img": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80"},
+      {"id": 602, "name": "Cheesecake", "desc": "Creamy cheesecake slice.", "price": 129, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 603, "name": "Fruit Tart", "desc": "Tart topped with fresh fruits.", "price": 119, "veg": true, "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80"}
+    ]
+  }
+]
+  

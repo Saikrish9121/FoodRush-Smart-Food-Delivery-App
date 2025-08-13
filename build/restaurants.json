@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "Punjabi Tadka",
+    "logo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=100&q=80",
+    "cuisine": ["North Indian", "Punjabi"],
+    "rating": 4.4,
+    "deliveryTime": 30,
+    "offers": ["50% OFF", "Free Delivery"],
+    "menu": [
+      {"id": 101, "name": "Paneer Butter Masala", "desc": "Creamy paneer curry.", "price": 199, "veg": true, "img": "https://images.unsplash.com/photo-1600628422019-6c3e1f8c8c6a?w=400&q=80"},
+      {"id": 102, "name": "Dal Makhani", "desc": "Rich black lentil curry.", "price": 179, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 103, "name": "Butter Chicken", "desc": "Classic creamy chicken curry.", "price": 249, "veg": false, "img": "https://images.unsplash.com/photo-1523987355523-c7b5b0723c6a?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bombay Bites",
+    "logo": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=100&q=80",
+    "cuisine": ["Street Food", "Maharashtrian"],
+    "rating": 4.2,
+    "deliveryTime": 25,
+    "offers": ["30% OFF"],
+    "menu": [
+      {"id": 201, "name": "Vada Pav", "desc": "Mumbai's favorite spicy potato bun.", "price": 49, "veg": true, "img": "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=400&q=80"},
+      {"id": 202, "name": "Pav Bhaji", "desc": "Spicy mashed veggies with buttered buns.", "price": 99, "veg": true, "img": "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=400&q=80"},
+      {"id": 203, "name": "Misal Pav", "desc": "Spicy sprouted curry with bread.", "price": 89, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sushi World",
+    "logo": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=100&q=80",
+    "cuisine": ["Japanese", "Asian"],
+    "rating": 4.7,
+    "deliveryTime": 40,
+    "offers": ["20% OFF on Sushi"],
+    "menu": [
+      {"id": 301, "name": "Veg Sushi Platter", "desc": "Assorted veg sushi rolls.", "price": 299, "veg": true, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 302, "name": "Salmon Nigiri", "desc": "Fresh salmon over rice.", "price": 349, "veg": false, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"},
+      {"id": 303, "name": "Tempura Udon", "desc": "Udon noodles with tempura.", "price": 229, "veg": false, "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80"}
+    ]
+  }
+]
+  
